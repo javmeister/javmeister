@@ -1,46 +1,22 @@
-# Hey there 👋, I'm Javier!
+# Javier Lerones `// javmeister`
 
-Software Engineer | Dad | Making Web3 games for FUN
+I build with TypeScript, usually in Angular. I like reusable UI, fast render loops, and the occasional excuse to turn a spreadsheet into a space economy.
 
-[![Twitter: Javier Lerones](https://img.shields.io/twitter/follow/JavierLerones?style=social)](https://twitter.com/JavierLerones)
-[![Linkedin: Javier Lerones](https://img.shields.io/badge/-javierleronesgallego-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/javierleronesgallego/)](https://www.linkedin.com/in/javierleronesgallego/)
-[![GitHub JavMeister](https://img.shields.io/github/followers/javmeister?label=follow&style=social)](https://github.com/javmeister)
+## 🚀 Singularity
 
+I'm building **Singularity**, a real-time space strategy game that runs in the browser. Explore the Velorum galaxy, build up your industry, and see how long your fleet can hold against the Veyr.
 
-### A little more about me...  
+**[Visit Singularity](https://singularity-online.com/)** · **[Read the stories on Quasar](https://quasar.blog/)**
 
-```javascript
-const javmeister = {
-  pronouns: ["he", "his"],
-  coding: [Javascript, Typescript, HTML, CSS, Solana, Web3],
-  tools: [Angular, NgRx, Node, Storybook, Web Components, Jest, Cypress, Docker, Kubernetes, Unity, ThreeJS, BabylonJS],
-  architecture: ["microservices", "event-driven", "design system pattern"],
-  sideProject: {
-    name: "Velorum Games",
-    description: "A Web3 space-themed browser game made in Unity, more than one hundred thousand solar systems to explore.",
-    where: "https://velorum.games"
-  },
-}
-```
+### Under the hood
 
-Interested in web development + Web3 games? stop by and say hi! :)
+- **Rendering:** Babylon Lite and WebGPU, with a Canvas fallback.
+- **Procedural art:** Ships and stations generated from mesh recipes and texture atlases.
+- **Simulation:** Fleet navigation, mining, manufacturing, and a 100-wave Challenge mode with checkpoint recovery.
+- **Tooling:** Angular, TypeScript, Nx, and Storybook. I care about how things feel at 60 FPS and how easy they are to change afterward.
 
-### 📖 My Blogs
+### Open source
 
-Come check out my personal blog at https://blog.javierlerones.dev/
+**[Velorum Galaxy Map](https://github.com/javmeister/galaxy)** is the earlier Angular and Three.js prototype. It’s a snapshot of where the galaxy started, not the source for the current game.
 
-We also published a lot of content related to Singularity and AI-generated gaming content on our separate blog: https://quasar.blog
-
-### 🚀 Singularity / Velorum
-
-This one requires its own section. Over the past year or so I've been working on that Web3 game I mention in my bio above. The game itself is made with Unity, however, an early version was entirely created in TypeScript with Three.js. 
-
-I've decided to open source the code for that version of the game, you can find it as a public repository here: https://github.com/javmeister/galaxy. And since it is a static HTML SPA made with Angular, I've pushed a live build to https://galaxy.javierlerones.dev 
-
-![velorum-galaxy-map-screenshot](https://github.com/javmeister/javmeister/assets/5751787/07786bfe-1454-40e7-ac50-4a81e65e0abc)
-
-Go check out the code, and fork it if you want. If you use it for any other project, please give me credit somewhere on your game/app and reach out to me, and I will post a link to your app.
-
-
-
-
+[LinkedIn](https://www.linkedin.com/in/javierleronesgallego/)
